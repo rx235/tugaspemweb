@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rendra Hairul Assyfa - Mahasiswa</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #74b9ff 0%, #0984e3 100%); /* Elemen desain: gradient background biru */
+            color: #fff;
+            margin: 0;
+            padding: 20px;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .container {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 15px;
+            padding: 30px;
+            max-width: 600px;
+            width: 100%;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+            text-align: center;
+        }
+        h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+        }
+        .profile-img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            background: #fff;
+            margin: 20px auto;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 4em;
+            color: #0984e3;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        }
+        p {
+            font-size: 1.1em;
+            line-height: 1.6;
+            margin: 15px 0;
+        }
+        button {
+            background: #00b894;
+            color: white;
+            border: none;
+            padding: 12px 24px;
+            border-radius: 25px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            margin: 10px;
+        }
+        button:hover {
+            background: #00a085;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+        }
+        #timeDisplay {
+            margin-top: 20px;
+            font-weight: bold;
+            color: #ffeaa7;
+        }
+        .social-icons {
+            margin-top: 20px;
+        }
+        .social-icons a {
+            color: #fff;
+            font-size: 2em;
+            margin: 0 10px;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        .social-icons a:hover {
+            color: #ffeaa7;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Rendra Hairul Assyfa</h1> <!-- Heading dengan nama baru -->
+        
+        <div class="profile-img">🧑‍🎓</div> <!-- Emoji profil mahasiswa baru -->
+        
+        <p>Halo, nama saya Rendra Hairul Assyfa. Saya adalah mahasiswa di universitas teknologi bandung dengan NIM : 23552011429 Saya merupakan mahasiswa jurusan teknik informarika Fakultas Industri kreatif</p> <!-- Paragraf 1 -->
+        
+        <p>Hobi saya yaitu bermain bola atau menonton pertandingan bola terutama club bola yang saya cintai yaitu arsenal</p> <!-- Paragraf 2 -->
+        
+        <p>Saya berharap bisa berkontribusi di dunia teknologi dengan membuat aplikasi yang bermanfaat bagi masyarakat, seperti solusi untuk masalah lingkungan atau pendidikan.</p> <!-- Paragraf 3 -->
+        
+        <button onclick="showCurrentTime()">Tampilkan Tanggal & Jam</button>
+        <button onclick="showAlert()">Pesan Motivasi</button>
+        
+        <p id="timeDisplay"></p>
+        
+        <div class="social-icons">
+            <a href="#" title="LinkedIn">💼</a>
+            <a href="#" title="GitHub">🐙</a>
+            <a href="#" title="Email">📧</a>
+        </div>
+    </div>
+    
+    <script>
+        function showCurrentTime() {
+            const now = new Date();
+            const timeString = now.toLocaleString('id-ID');
+            document.getElementById('timeDisplay').innerText = 'Tanggal dan Jam Sekarang: ' + timeString;
+        }
+        
+        function showAlert() {
+            alert('Jangan pernah berhenti belajar! Setiap langkah kecil membawa kita lebih dekat ke impian.');
+        }
+    </script>
+</body>
+</html>
